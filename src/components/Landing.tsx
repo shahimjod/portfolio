@@ -1,12 +1,6 @@
 import { PropsWithChildren } from "react";
 import "./styles/Landing.css";
 
-const roles = [
-  "Software Developer @ Teksilicon",
-  "Full-Stack Developer",
-  "Java Backend Developer",
-  "Generative AI Developer",
-];
 
 const Landing = ({ children }: PropsWithChildren) => {
   return (
@@ -24,14 +18,11 @@ const Landing = ({ children }: PropsWithChildren) => {
           <div className="landing-info">
             <h3>I am</h3>
             <h2 className="landing-info-h2">
-              {roles.map((role, index) => (
-                <div
-                  key={role}
-                  className={`landing-role ${index === 0 ? "landing-role-active" : ""}`}
-                >
-                  {role}
-                </div>
-              ))}
+              <div className="landing-role">
+                Full Stack
+                <br />
+                Developer
+              </div>
             </h2>
           </div>
         </div>

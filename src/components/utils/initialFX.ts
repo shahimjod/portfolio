@@ -55,31 +55,14 @@ export function initialFX() {
     }
   );
 
-  const roleEls = gsap.utils.toArray<HTMLElement>(".landing-role");
-  if (roleEls.length > 1) {
-    const roleTimeline = gsap.timeline({ repeat: -1, repeatDelay: 0 });
-    roleEls.forEach((roleElement) => {
-      const split = new SplitText(roleElement, {
-        type: "chars,lines",
-        linesClass: "split-h2",
-      });
-      gsap.set(split.chars, { autoAlpha: 0, yPercent: 120 });
-      roleTimeline
-        .to(split.chars, {
-          autoAlpha: 1,
-          yPercent: 0,
-          duration: 0.8,
-          stagger: 0.02,
-          ease: "power3.out",
-        })
-        .to({}, { duration: 1.8 })
-        .to(split.chars, {
-          autoAlpha: 0,
-          yPercent: -120,
-          duration: 0.5,
-          stagger: 0.02,
-          ease: "power3.in",
-        });
-    });
+  const role = document.querySelector<HTMLElement>(".landing-role");
+  if (role && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    // Reveal the role once with the intro, then hold still.
+    const split = new SplitText(role, { type: "chars,lines", linesClass: "split-h2" });
+    gsap.fromTo(
+      split.chars,
+      { autoAlpha: 0, yPercent: 120 },
+      { autoAlpha: 1, yPercent: 0, duration: 1, stagger: 0.025, ease: "expo.out", delay: 1 }
+    );
   }
 }

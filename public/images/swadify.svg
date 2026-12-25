@@ -1,23 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Swadify logo">
-  <title>Swadify logo</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="swadify-title">
+  <title id="swadify-title">Swadify</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#14223a"/>
-      <stop offset="1" stop-color="#0a0e17"/>
-    </linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5eead4"/>
-      <stop offset="1" stop-color="#38bdf8"/>
+    <!-- motion: teal leaves the bowl, cools to sky as it travels -->
+    <linearGradient id="swadify-route" gradientUnits="userSpaceOnUse" x1="256" y1="296" x2="256" y2="88">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="#5eead4" stroke-opacity="0.22" stroke-width="4"/>
-  <path d="M104 262 H408 C408 346 340 404 256 404 C172 404 104 346 104 262 Z" fill="url(#ac)"/>
-  <rect x="176" y="404" width="160" height="22" rx="11" fill="#38bdf8"/>
-  <g fill="none" stroke="#e2fdf8" stroke-width="18" stroke-linecap="round">
-    <path d="M196 214 C176 190 216 170 196 140"/>
-    <path d="M256 214 C236 186 276 162 256 122"/>
-    <path d="M316 214 C296 190 336 170 316 140"/>
-  </g>
-  <path d="M150 300 C170 344 206 366 250 372" fill="none" stroke="#0a0e17" stroke-opacity="0.35" stroke-width="12" stroke-linecap="round"/>
+  <!-- ground -->
+  <rect width="512" height="512" rx="112" fill="#0A0E17"/>
+  <!-- vessel: r108 arc from centre (256,312), rim corners filleted r12 -->
+  <path d="M160.753 312 H351.247 A12 12 0 0 1 363.153 325.5 A108 108 0 0 1 148.847 325.5 A12 12 0 0 1 160.753 312 Z" fill="#5EEAD4"/>
+  <!-- steam / route: two r44 half-turns on the vessel axis, 32 module -->
+  <path d="M256 280 A44 44 0 0 0 256 192 A44 44 0 0 1 256 104" fill="none" stroke="url(#swadify-route)" stroke-width="32" stroke-linecap="round"/>
+  <!-- destination: the single point of light, 16 gap after the terminal -->
+  <circle cx="308" cy="104" r="20" fill="#E2FDF8"/>
 </svg>

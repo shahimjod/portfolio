@@ -1,26 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="MeshPay logo">
-  <title>MeshPay logo</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">MeshPay</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#14223a"/>
-      <stop offset="1" stop-color="#0a0e17"/>
-    </linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5eead4"/>
-      <stop offset="1" stop-color="#38bdf8"/>
+    <linearGradient id="hop" gradientUnits="userSpaceOnUse" x1="144" y1="0" x2="368" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="#5eead4" stroke-opacity="0.22" stroke-width="4"/>
-  <g stroke="#5eead4" stroke-opacity="0.55" stroke-width="10" stroke-linecap="round">
-    <line x1="120" y1="150" x2="256" y2="256"/><line x1="392" y1="150" x2="256" y2="256"/>
-    <line x1="120" y1="362" x2="256" y2="256"/><line x1="392" y1="362" x2="256" y2="256"/>
-    <line x1="120" y1="150" x2="120" y2="362"/><line x1="392" y1="150" x2="392" y2="362"/>
+  <rect width="512" height="512" rx="112" fill="#0A0E17"/>
+  <!-- idle mesh nodes -->
+  <g fill="#5EEAD4" opacity="0.22">
+    <circle cx="256" cy="144" r="14"/>
+    <circle cx="256" cy="368" r="14"/>
   </g>
-  <g fill="#0a0e17" stroke="#5eead4" stroke-width="12">
-    <circle cx="120" cy="150" r="26"/><circle cx="392" cy="150" r="26"/>
-    <circle cx="120" cy="362" r="26"/><circle cx="392" cy="362" r="26"/>
+  <!-- lit route, origin to bridge, one M -->
+  <path d="M144 368V144L256 256L368 144V368" fill="none" stroke="url(#hop)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- relay nodes cut into the route -->
+  <g fill="#0A0E17">
+    <circle cx="144" cy="144" r="9"/>
+    <circle cx="256" cy="256" r="9"/>
+    <circle cx="368" cy="144" r="9"/>
   </g>
-  <path d="M256 168 L330 196 V262 C330 314 298 346 256 364 C214 346 182 314 182 262 V196 Z" fill="url(#ac)"/>
-  <path d="M226 250 H290 M226 222 H290 M244 222 C276 222 276 274 244 274 L286 318" fill="none" stroke="#0a0e17" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- sealed packet at origin -->
+  <rect x="116" y="340" width="56" height="56" rx="10" transform="rotate(45 144 368)" fill="#5EEAD4"/>
+  <!-- bridge node, the one point of light, set apart by an ink gap -->
+  <circle cx="368" cy="368" r="40" fill="#0A0E17"/>
+  <circle cx="368" cy="368" r="28" fill="#E2FDF8"/>
 </svg>

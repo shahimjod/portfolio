@@ -1,25 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Orbit Business OS project illustration">
-  <title>Orbit Business OS project illustration</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="orbit-title">
+  <title id="orbit-title">Orbit</title>
+  <!-- one module m = 32: core diameter 2m, ring strokes m, gaps m, slot 2m, light 1m -->
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#14223a"/>
-      <stop offset="1" stop-color="#0a0e17"/>
+    <linearGradient id="orbit-depth" x1="96" y1="416" x2="416" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
     </linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5eead4"/>
-      <stop offset="1" stop-color="#38bdf8"/>
-    </linearGradient>
+    <mask id="orbit-slot" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff"/>
+      <rect x="0" y="-32" width="260" height="64" fill="#000" transform="translate(256 256) rotate(-45)"/>
+    </mask>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="#5eead4" stroke-opacity="0.22" stroke-width="4"/>
-  <ellipse cx="256" cy="256" rx="176" ry="72" fill="none" stroke="#5eead4" stroke-opacity="0.45" stroke-width="8" transform="rotate(-24 256 256)"/>
-  <ellipse cx="256" cy="256" rx="176" ry="72" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="8" transform="rotate(36 256 256)"/>
-  <circle cx="256" cy="256" r="62" fill="url(#ac)"/>
-  <g fill="#0a0e17">
-    <rect x="226" y="226" width="26" height="26" rx="6"/><rect x="260" y="226" width="26" height="26" rx="6"/>
-    <rect x="226" y="260" width="26" height="26" rx="6"/><rect x="260" y="260" width="26" height="26" rx="6"/>
+  <rect width="512" height="512" rx="112" fill="#0A0E17"/>
+  <g fill="none" stroke="url(#orbit-depth)" stroke-width="32" mask="url(#orbit-slot)">
+    <circle cx="256" cy="256" r="80"/>
+    <circle cx="256" cy="256" r="144"/>
   </g>
-  <circle cx="99" cy="324" r="18" fill="#5eead4"/>
-  <circle cx="400" cy="150" r="14" fill="#38bdf8"/>
-  <circle cx="352" cy="410" r="12" fill="#e2fdf8"/>
+  <circle cx="256" cy="256" r="32" fill="#5EEAD4"/>
+  <circle cx="357.82" cy="154.18" r="16" fill="#E2FDF8"/>
 </svg>

@@ -1,14 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="LectureLens logo">
+  <title>LectureLens logo</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#131f31"/>
+      <stop offset="0" stop-color="#14223a"/>
       <stop offset="1" stop-color="#0a0e17"/>
     </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
-  <rect x="12" y="12" width="488" height="488" rx="94" fill="none" stroke="#f9a8d4" stroke-opacity="0.25" stroke-width="4"/>
-  <rect x="256" y="150" width="14" height="14" transform="translate(-7,-7)" fill="#f9a8d4" fill-opacity="0.55"/>
-  <text x="256" y="262" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" fill="#eae5ec" text-anchor="middle" letter-spacing="1">LectureLens</text>
-  <text x="256" y="348" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" fill="#f9a8d4" text-anchor="middle" letter-spacing="4">YouTube RAG</text>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="#5eead4" stroke-opacity="0.22" stroke-width="4"/>
+  <circle cx="226" cy="226" r="118" fill="none" stroke="url(#ac)" stroke-width="34"/>
+  <line x1="312" y1="312" x2="398" y2="398" stroke="#38bdf8" stroke-width="44" stroke-linecap="round"/>
+  <path d="M196 170 L284 226 L196 282 Z" fill="#e2fdf8" stroke="#e2fdf8" stroke-width="14" stroke-linejoin="round"/>
+  <g stroke="#5eead4" stroke-width="10" stroke-linecap="round">
+    <line x1="120" y1="440" x2="300" y2="440" stroke-opacity="0.35"/>
+    <line x1="120" y1="440" x2="214" y2="440"/>
+  </g>
+  <circle cx="214" cy="440" r="14" fill="#5eead4"/>
 </svg>

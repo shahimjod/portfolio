@@ -1,5 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0a0e17"/>
-  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#5eead4" stroke-opacity="0.45" stroke-width="2.5"/>
-  <text x="32" y="42" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#5eead4" text-anchor="middle">MS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Shahim Sheesh logo">
+  <title>Shahim Sheesh logo</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14223a"/>
+      <stop offset="1" stop-color="#0a0e17"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="#5eead4" stroke-opacity="0.22" stroke-width="4"/>
+  <path d="M338 168 C338 128 302 112 256 112 C206 112 172 136 172 180 C172 226 214 240 256 252 C300 264 342 280 342 330 C342 378 304 400 256 400 C208 400 174 382 174 344"
+        fill="none" stroke="url(#ac)" stroke-width="46" stroke-linecap="round"/>
+  <circle cx="338" cy="168" r="30" fill="#0a0e17" stroke="#5eead4" stroke-width="14"/>
+  <circle cx="174" cy="344" r="30" fill="#0a0e17" stroke="#38bdf8" stroke-width="14"/>
+  
 </svg>

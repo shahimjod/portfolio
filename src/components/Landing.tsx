@@ -2,9 +2,9 @@ import { PropsWithChildren } from "react";
 import "./styles/Landing.css";
 
 const roles = [
-  "Full-Stack Java Developer",
+  "Software Developer @ Teksilicon",
+  "Full-Stack Developer",
   "Java Backend Developer",
-  "Spring Boot Developer",
   "Generative AI Developer",
 ];
 

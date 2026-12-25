@@ -9,10 +9,18 @@ interface Project {
   tools: string;
   description: string;
   image: string;
-  link: string;
+  link?: string;
 }
 
 const projects: Project[] = [
+  {
+    title: "Orbit Business OS",
+    category: "Multi-tenant SaaS · Teksilicon",
+    tools: "TypeScript · Next.js · PostgreSQL · Row-Level Security · RBAC · Docker · CI/CD",
+    description:
+      "Teksilicon's business operating system bringing CRM, Finance and Project Management onto one shared data model. Tenant isolation with PostgreSQL Row-Level Security, RBAC, audit logging and an event-driven transactional outbox, with CRM pipelines, saved views, custom fields, full-text search and CSV import/export, gated by 900+ automated tests. Private company repository.",
+    image: "/images/orbit.svg",
+  },
   {
     title: "MeshPay",
     category: "Offline UPI Payment System",

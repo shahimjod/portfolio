@@ -88,23 +88,23 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
             <div className="what-content-in">
               <h3>BACKEND ENGINEERING</h3>
-              <h4>Building Reliable Java Applications</h4>
+              <h4>Building Secure, Scalable Systems</h4>
               <p>
-                I build maintainable backend and full-stack applications using
-                Java, Spring Boot, Hibernate, JDBC, REST APIs and MySQL with
-                layered MVC architecture, transactional workflows, validation,
-                exception handling and concurrency-aware design.
+                I build multi-tenant SaaS backends and full-stack applications
+                with Java, Spring Boot, TypeScript, Next.js and PostgreSQL:
+                Row-Level Security, RBAC, event-driven workflows, transactional
+                logic and automated testing with CI/CD.
               </p>
               <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Java</div>
                 <div className="what-tags">Spring Boot</div>
                 <div className="what-tags">Hibernate</div>
-                <div className="what-tags">JDBC</div>
+                <div className="what-tags">TypeScript</div>
+                <div className="what-tags">Next.js</div>
+                <div className="what-tags">PostgreSQL</div>
                 <div className="what-tags">REST APIs</div>
-                <div className="what-tags">MySQL</div>
-                <div className="what-tags">MVC</div>
-                <div className="what-tags">DAO</div>
+                <div className="what-tags">RBAC</div>
                 <div className="what-tags">Transactions</div>
                 <div className="what-tags">Concurrency</div>
               </div>
